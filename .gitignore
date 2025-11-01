@@ -1,0 +1,33 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Power BI / Analytics
+*.pbix
+*.pbit
+*.pbixTemp
+*.zip
+
+# Logs / temps
+*.log
+*.tmp
+.cache/
+~$*
+
+# IDE / build
+bin/
+obj/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Tabular Editor backups/logs
+TabularEditorLogs/
+**/*.bak
+**/*.bkp
+
+# Python/Node (if you add tooling)
+__pycache__/
+*.pyc
+node_modules/
